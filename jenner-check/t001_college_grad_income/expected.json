@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-12-27T06:47:22Z",
+  "_captured_run_id": "r_822a82becdde46c2b4f5b625314bc560",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MATCH has 24 observations and 4 variables.",
+    "NOTE: The data set WORK.NOINC has 5 observations and 4 variables.",
+    "NOTE: The data set WORK.NOGRAD has 4 observations and 4 variables.",
+    "NOTE: Format COLLGRADF has been output."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

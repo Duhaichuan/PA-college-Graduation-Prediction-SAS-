@@ -1,0 +1,331 @@
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.INCOME            Observations          28
+                          Member Type          DATA                   Variables             3
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    24
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    338
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/income.parque
+                    t
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704741
+Access Permission   rw-r--r--
+File Size (bytes)   2341
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              2    median      Num       8
+                                              3    pop         Num       8
+                                              1    zip         Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.GRAD              Observations          29
+                          Member Type          DATA                   Variables             2
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    16
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    506
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/grad.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704747
+Access Permission   rw-r--r--
+File Size (bytes)   1945
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              2    CollGrad    Num       8
+                                              1    zip         Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MATCH             Observations          24
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    32
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    254
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/match.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704748
+Access Permission   rw-r--r--
+File Size (bytes)   3107
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    CollGrad    Num       8
+                                              2    median      Num       8
+                                              3    pop         Num       8
+                                              1    zip         Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     4
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.NOINC             Observations          5
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    32
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    254
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/noinc.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704749
+Access Permission   rw-r--r--
+File Size (bytes)   2707
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    CollGrad    Num       8
+                                              2    median      Num       8
+                                              3    pop         Num       8
+                                              1    zip         Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     5
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.NOGRAD            Observations          4
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    32
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    254
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/nograd.parque
+                    t
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704750
+Access Permission   rw-r--r--
+File Size (bytes)   2815
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    CollGrad    Num       8
+                                              2    median      Num       8
+                                              3    pop         Num       8
+                                              1    zip         Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     6
+
+                                                                          Coll
+                                         Obs     zip     median    pop    Grad
+
+                                          1     19182       .       .     0.05
+                                          2     19189       .       .     0.16
+                                          3     19196       .       .     0.19
+                                          4     19203       .       .     0.17
+                                          5     19950       .       .     0.09
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     7
+
+                                                                           Coll
+                                        Obs     zip     median     pop     Grad
+
+                                         1     19000     62000    20676      .
+                                         2     19007     45000    26756      .
+                                         3     19900     87000    30381      .
+                                         4     19901     52000    16084      .
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     8
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  CollGrad
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               0.18666667    Sum Observations          4.48
+                            Std Deviation      0.09304822    Variance            0.00865797
+                            Skewness            0.0126125    Kurtosis            -1.0358496
+                            Uncorrected SS         1.0354    Corrected SS        0.19913333
+                            Coeff Variation    49.8472601    Std Error Mean      0.01899339
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.186667     Std Deviation            0.09305
+                                 Median   0.190000     Variance                 0.00866
+                                 Mode     0.140000     Range                    0.31000
+                                                       Interquartile Range      0.14000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.827981    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          0.35
+                                                 99%               0.35
+                                                 95%               0.32
+                                                 90%               0.31
+                                                 75% Q3            0.26
+                                                 50% Median        0.19
+                                                 25% Q1            0.12
+                                                 10%               0.06
+                                                 5%                0.04
+                                                 1%                0.04
+                                                 0% Min            0.04
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           0.04        5         0.29       20
+                                           0.04        3         0.30       16
+                                           0.06       13         0.31        6
+                                           0.07        4         0.32        9
+                                           0.08       24         0.35        8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026     9
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MATCH             Observations          24
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/27/2026 06:47:13    Observation Length    40
+                          Last Modified        12/27/2026 06:47:13    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    203
+Filename            /tmp/work/r_822a82becdde46c2b4f5b625314bc560/work/a0996d00-478b-4517-b45d-fea42807fa7d/match.parquet
+Release Created     1.5.149
+Host Created        LINUX
+Inode Number        3704755
+Access Permission   rw-r--r--
+File Size (bytes)   3933
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                       #    Variable       Type    Len    Format        Label
+
+                       4    CollGrad       Num       8
+                       5    CollGradGrp    Num       8    COLLGRADF.    College Graduation Group
+                       2    median         Num       8
+                       3    pop            Num       8
+                       1    zip            Num       8
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026    10
+
+                                                  The MEANS Procedure
+
+                                                            N
+                              College Graduation Group    Obs    Variable             Mean
+                              ------------------------------------------------------------
+                              low                           5    median      66000.0000000
+                                                                 pop         21423.6000000
+
+                              med-low                       1    median      66000.0000000
+                                                                 pop         13476.0000000
+
+                              med-high                      7    median      72571.4285714
+                                                                 pop         20241.8571429
+
+                              high                         11    median      65636.3636364
+                                                                 pop         21055.7272727
+                              ------------------------------------------------------------
+
+                                                   The Jenner System               06:47 Sunday, December 27, 2026    11
+
+                                Coll
+                         Obs    GradGrp     _TYPE_    _FREQ_    _STAT_      median         pop
+
+                           9    low            1         5       MEAN     66000.00    21423.60
+                          14    med-low        1         1       MEAN     66000.00    13476.00
+                          19    med-high       1         7       MEAN     72571.43    20241.86
+                          24    high           1        11       MEAN     65636.36    21055.73
+
+
