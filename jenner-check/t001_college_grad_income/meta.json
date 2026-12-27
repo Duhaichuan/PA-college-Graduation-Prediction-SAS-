@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_college_grad_income",
+  "source_file": "SAS MiniProject.sas",
+  "source_blob_sha": "dd4d74352ff9340b3d9b909703f7d3a1f2e0ec28",
+  "source_commit": "71106d9e563bce9efca4f23cf965cbf920525cdb",
+  "notes": "Zip-code merge of median income and PA college graduation, quartile groups, PROC MEANS by group. The two PROC IMPORT xlsx reads were replaced by small inline datalines tables with the same variable names; every later step is unchanged."
+}
